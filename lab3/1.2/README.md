@@ -59,7 +59,7 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: harbor.crownlabs.polito.it/proxy/nginxdemos/hello:0.3-plain-text
+        image: harbor.ng.crownlabs.polito.it/proxy/nginxdemos/hello:0.3-plain-text
         ports:
         - name: http
           containerPort: 80
@@ -285,7 +285,7 @@ spec:
         app: mysql
     spec:
       containers:
-      - image: harbor.crownlabs.polito.it/proxy/library/mysql:5.6
+      - image: harbor.ng.crownlabs.polito.it/proxy/library/mysql:5.6
         name: mysql
         env:
         # Use a secret in real usage

@@ -156,7 +156,7 @@ kubectl get nodes worker-1 -o yaml
 Questions:
 
 - Which are the fields in the node resource that state the available
-  resources? (They are two)
+  resources? (There are two)
 
 - Explain the meaning of those fields by leveraging the “kubectl
   explain“ tool.
@@ -200,7 +200,7 @@ spec:
 First, let run a pod which attempts to consume an entire CPU:
 ```sh
 kubectl create deploy stress \
-    --image=harbor.crownlabs.polito.it/proxy/alexeiled/stress-ng:0.12.05 \
+    --image=harbor.ng.crownlabs.polito.it/proxy/alexeiled/stress-ng:0.12.05 \
     -- /stress-ng --cpu=1
 ```
 - How many CPUs is the pod consuming? (It takes some time before the
@@ -301,7 +301,7 @@ and send an infinite loop of queries to the php-apache service (please
 run it in a different terminal):
 ```sh
 kubectl run -it --rm load-generator \
-    --image=harbor.crownlabs.polito.it/proxy/library/busybox:1.34 -- /bin/sh
+    --image=harbor.ng.crownlabs.polito.it/proxy/library/busybox:1.34 -- /bin/sh
 ```
 
 If you don't see a command prompt, try pressing enter.
